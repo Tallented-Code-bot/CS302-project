@@ -2,7 +2,7 @@
 
 
 \begin{abstract}
-Stuxnet is one of the most influential computer viruses of the 2010’s and has played a big impact on the international cybersecurity industry. This is because it is known as the first nation state led cyberattack on another nation, which could have major political ramifications.[16] Stuxnet is believed to be developed over many years between the United States and Israel intelligence services with Iran's nuclear program as its target.[13] This program had the codename of Operation Olympic games and was originally started in 2006 during the Bush administration and continued during the Obama administration. This sophisticated computer virus would eventually escape its target of Iran's uranium enrichment efforts [18] Becoming a big talking point in the international IT/cybersecurity community as it started to affect computers outside Iran. Stuxnet would also have an impact on computing ethics due to it being the first nation state cyberattack on another nation. Leading it to be a turning point in computer ethics. While Stuxnet did do physical damage that damage did not include human injuries or death. Which means the ethical concerns are mainly on why and if it should have been used. One of the biggest factors of this is the reasoning behind Stuxnet was to take out Iranian nuclear capabilities through a cyberattack. Specifically to prevent Israel by taking conventional measures by using missiles to attack. Which would have led to many innocent deaths. Because of this the ethical considerations are a bit more profound and lean towards why this is more acceptable as the alternative would have surely led to injury and death. Previously there have been many articles on this topic over the past 15 years with a documentary also existing.
+Discovered in 2010, Stuxnet was the first known state-sponsored cyberweapon engineered to cause physical destruction, targeting industrial control systems to sabotage centrifuges at Iran’s Natanz nuclear facility. While the operation delayed Iranian uranium enrichment without direct human casualties, its unintended spread across over 100,000 computers worldwide raised critical ethical concerns. This paper evaluates Stuxnet against conventional military airstrikes and diplomatic sanctions using Act Utilitarianism, Rule Utilitarianism, Aristotelian Virtue Ethics, and the IEEE/ACM Software Engineering Code of Ethics. Our analysis shows that while Stuxnet served as a restrained, non-lethal middle ground that averted regional armed conflict, its flawed containment, sensor deception, and exploitation of four zero-day vulnerabilities compromised global digital infrastructure. Ultimately, we conclude that although the operation was ethically defensible as an immediate preventive measure, future state-level cyber actions require strict non-propagating payloads and responsible vulnerability disclosure.
 \end{abstract}
 
 
@@ -12,7 +12,51 @@ Stuxnet is one of the most influential computer viruses of the 2010’s and has 
 
 
 \section{Case Summary}
-Stuxnet was a virus discovered by a Belarusian antivirus company VirusBlokAda employee Sergey Ulasen whose customers In Iran the virus was attacking.[18] Stuxnet refers to a piece of malicious computer code which was discovered on June 17, 2010. Stuxnet specifically targeted supervisory control and data acquisition (SCADA) systems which are responsible for the management and control of hardware and industrial systems and is believed to be responsible for causing damage to the Iran nuclear program after its first installation at the Natanz Nuclear Facility in 2009. Once it was found It was given the name Stuxnet by cybersecurity specialists but was named "the bug" [13]  internally while it was being developed. The code of the virus was found to be 20 times the size of normal virus code. Due to this size and sophistication the consensus was that the worm was developed by a nation state and not a hacker group.(Kushner) Stuxnet was also the first malicious software (malware) designed specifically to attack a particular type of industrial control system. In this case the suspected target was industrial processes controlled by Siemens SIMATIC WinCC and PCS 7 control systems running on windows.[18] Stuxnet used 4 zero-day attacks to infect systems then it would utilize a kernel-mode rootkit to remain undetected on the infected windows system, this rootkit consisted of device drivers which were digitally signed with stolen certificates from Realtek and JMicron which allowed Stuxnet to appear as trusted software from well-known vendors allowing it to remain undetected for a long period of time. The code itself was known as a self-replicating worm that attacked programmable logic controllers in the uranium enrichment centrifuges. Stuxnet was first spread via USB and then used its capabilities as a worm to infect other devices. By targeting these centrifuges the virus could speed up or slow down how fast they were spinning and both would cause the same amount of damage to destroy the centrifuge. It would monitor the frequency of the motor attached and only attack systems that spin between 807 Hz and 1210 Hz and periodically modify the frequency to 1410 Hz then 2 Hz then 1064 Hz. Stuxnet reportedly destroyed over ⅕ of Iran’ nuclear centrifuges and infected over 200000 computers and caused 1000 machines to physically degrade. It also spread to many different countries with a study by Symantec showing that the main affected countries were Iran, Indonesia, and India with 58.9% of infected devices being Iranian, 18.2% being Indonesian, and 8.3% being Indian as well as small percentages of other countries like Azerbaijan, the U.S., and Pakistan. This attack would lead to many ethical and political conversations due to the nature of the attack and how it has affected relations between countries and cyberattacks. A future consideration is that “the example of Operation Olympics Games shows that complex cyber-sabotage operations resulting in the destruction of critical infrastructure on a large scale require the involvement of numerous state resources and advanced cyber activities, and the use of many different methods and intelligence sources. Thus, strong states with well-developed intelligence capabilities are much more capable of effectively using cyber-sabotage on a large scale.” [13]
+Stuxnet was a virus discovered by a Belarusian antivirus company VirusBlokAda
+employee Sergey Ulasen whose customers In Iran the virus was attacking.[18]
+Stuxnet refers to a piece of malicious computer code which was discovered on
+June 17, 2010. Stuxnet specifically targeted supervisory control and data
+acquisition (SCADA) systems which are responsible for the management and control
+of hardware and industrial systems and is believed to be responsible for causing
+damage to the Iran nuclear program after its first installation at the Natanz
+Nuclear Facility in 2009. Once it was found It was given the name Stuxnet by
+cybersecurity specialists but was named "the bug" [13] internally while it was
+being developed. The code of the virus was found to be 20 times the size of
+normal virus code. Due to this size and sophistication the consensus was that
+the worm was developed by a nation state and not a hacker group. \todo{fix citation}
+(Kushner)
+Stuxnet was also the first malicious software (malware) designed specifically to
+attack a particular type of industrial control system. In this case the
+suspected target was industrial processes controlled by Siemens SIMATIC WinCC
+and PCS 7 control systems running on windows.[18] Stuxnet used 4 zero-day
+attacks to infect systems then it would utilize a kernel-mode rootkit to remain
+undetected on the infected windows system, this rootkit consisted of device
+drivers which were digitally signed with stolen certificates from Realtek and
+JMicron which allowed Stuxnet to appear as trusted software from well-known
+vendors allowing it to remain undetected for a long period of time. The code
+itself was known as a self-replicating worm that attacked programmable logic
+controllers in the uranium enrichment centrifuges. Stuxnet was first spread via
+USB and then used its capabilities as a worm to infect other devices. By
+targeting these centrifuges the virus could speed up or slow down how fast they
+were spinning and both would cause the same amount of damage to destroy the
+centrifuge. It would monitor the frequency of the motor attached and only attack
+systems that spin between 807 Hz and 1210 Hz and periodically modify the
+frequency to 1410 Hz then 2 Hz then 1064 Hz. Stuxnet reportedly destroyed over ⅕
+of Iran’ nuclear centrifuges and infected over 200000 computers and caused 1000
+machines to physically degrade. It also spread to many different countries with
+a study by Symantec showing that the main affected countries were Iran,
+Indonesia, and India with 58.9% of infected devices being Iranian, 18.2% being
+Indonesian, and 8.3% being Indian as well as small percentages of other
+countries like Azerbaijan, the U.S., and Pakistan. This attack would lead to
+many ethical and political conversations due to the nature of the attack and how
+it has affected relations between countries and cyberattacks. A future
+consideration is that “the example of Operation Olympics Games shows that
+complex cyber-sabotage operations resulting in the destruction of critical
+infrastructure on a large scale require the involvement of numerous state
+resources and advanced cyber activities, and the use of many different methods
+and intelligence sources. Thus, strong states with well-developed intelligence
+capabilities are much more capable of effectively using cyber-sabotage on a
+large scale.” [13]
 
 \section{Ethical Analysis}
 Act Utilitarianism:
