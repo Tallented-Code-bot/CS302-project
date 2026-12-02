@@ -1,11 +1,17 @@
-\documentclass[9pt]{ieeeconf}
+\documentclass[conference]{IEEEtran}
 
+
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{cite}
+\usepackage{etoolbox}
 \usepackage{bm} % for bold math symbols (incl. Greek letters) with \bm{}
 \usepackage{siunitx}
 \robustify\bfseries
 \usepackage{booktabs}
-\usepackage[capitalize,nameinlink]{cleveref}
 \usepackage{todonotes}
+\usepackage[hidelinks]{hyperref}
+\usepackage[capitalize,nameinlink]{cleveref}
 \crefname{equation}{}{}
 \Crefname{equation}{Equation}{Equations}
 
@@ -22,28 +28,11 @@
 \title{An Ethical Analysis of Stuxnet}
 
 
-% Authors:
-% Use \addauthor{Name}{affiliation ids}; affiliation ids must match those used in \addaffiliation.
-% Use \authorbreak to start a new line
-\addauthor{Owen Moore}{1}
-\addauthor{Calvin Tallent}{1}
-% \authorbreak
-\addauthor{Blake Platt}{1}
-\addauthor{Johnny Huang}{1}
-\addauthor{Max Reese}{1}
-\addauthor{Adam Ward}{1}
-\addauthor{Gregory Shanygin}{1}
-
-% Affiliations:
-% Use \addaffiliation{id}{text} (displayed marker will be affiliation id)
-% (Advanced) \addaffiliation{id}{marker}{text} can override the displayed marker (e.g., $\dagger$, etc).
-% Use an empty marker as \addaffiliation{id}{}{text} to suppress the marker entirely.
-\addaffiliation{1}{}{Washington State University\\ Pullman, WA}
-% \addaffiliation{1}{Affiliation 1, Address of Affiliation 1}
-% \addaffiliation{2}{Affiliation 2, Address of Affiliation 2}
-% % Use \affiliationbreak to start a new line if needed
-% \affiliationbreak
-% \addaffiliation{3}{Affiliation 3, Address of Affiliation 3}
+\author{
+\IEEEauthorblockN{Owen Moore, Calvin Tallent, Blake Platt, Johnny Huang,\\
+Max Reese, Adam Ward, Gregory Shanygin}
+\IEEEauthorblockA{Washington State University\\ Pullman, WA}
+}
 
 
 \begin{document}

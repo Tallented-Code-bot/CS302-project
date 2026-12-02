@@ -45,7 +45,7 @@ targeting these centrifuges the virus could speed up or slow down how fast they
 were spinning and both would cause the same amount of damage to destroy the
 centrifuge. It would monitor the frequency of the motor attached and only attack
 systems that spin between 807 Hz and 1210 Hz and periodically modify the
-frequency to 1410 Hz then 2 Hz then 1064 Hz. Stuxnet reportedly destroyed over ⅕
+frequency to 1410 Hz then 2 Hz then 1064 Hz. Stuxnet reportedly destroyed over $1/5$
 of Iran’ nuclear centrifuges and infected over 200000 computers and caused 1000
 machines to physically degrade. It also spread to many different countries with
 a study by Symantec showing that the main affected countries were Iran,
@@ -67,74 +67,92 @@ Act Utilitarianism:
 
 Act Utilitarianism judges an action by the resulting consequences. An action is ethical if it results in more good over all than any other action which was available~\cite{ref01_bentham1907,ref02_mill2001}. Evaluating Stuxnet with this ethical theory involves comparing it with realistic alternatives which the United States and Israel could have chosen instead. The first alternative is a military airstrike on Iran’s nuclear facilities, which would result in large scale damage to the program but also risked the threat of a true armed conflict. The second alternative is relying entirely on diplomatic action and economic sanctions, which would avoid sabotage and force but would also leave the Iranian nuclear program fully intact. The tables below score how each option affects each stakeholder group, on a scale from -10 (severe harm) to +10 (major benefit). The resulting totals will show which option produces the greatest total good.
 
-Stuxnet Malware Stakeholder Table:
+Table~\ref{tab:stuxnet-stakeholders} summarizes the stakeholder scores for Stuxnet.
 
-\begin{table}[H]
+\begin{table*}[t]
+\caption{Stakeholder Analysis of Stuxnet Malware}
+\label{tab:stuxnet-stakeholders}
 \centering
+\footnotesize
 \renewcommand{\arraystretch}{1.2}
-\begin{tabularx}{\columnwidth}{|p{2.6cm}|c|X|}
-\hline
-Stakeholder & Stuxnet & Reasoning \\ \hline
-Iranian government/leadership & -6 & Iran lost around 1,000 centrifuges and an estimated 1-2 years of progress. The government also suffered international embarrassment but neither the government nor the program was destroyed. \\ \hline
-Iranian nuclear scientists \& engineers & -3 & The work spent was wasted and they faced suspicion from the government since Iran initially blamed internal errors or sabotage. No physical harm was caused. \\ \hline
-Iranian Civilians & -1 & There were almost no direct effects on daily life. \\ \hline
-United States & +6 & Delayed Iranian uranium enrichment without a war or US casualties. The only downside was the loss of control once the code escaped. \\ \hline
-Israel & +7 & Reduced the thread of Iran on Israel while avoiding any diplomatic problems or risk of retaliation. \\ \hline
-Regional neighbors of Iran & +3 & The delay of Iran’s nuclear program reduced the pressure for a regional arms race while avoiding war. \\ \hline
-Global bystanders & -3 & The worm spread far beyond Iran to thousands of machines worldwide causing cleanup costs and security concerns. \\ \hline
-Global Public & -2 & Normalized state-sponsored cyberattacks against physical infrastructure and gave other malicious actors a framework to study. \\ \hline
-Future victims of cyberattacks & -4 & Iran responded to Stuxnet by creating its own cyber taskforce. The Saudi Aramco attack and the US bank attacks in 2012 are widely seen as connected. \\ \hline
-TOTALS: & -3 & Sets a precedent for cyberattacks but has no physical consequences. \\ \hline
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}c>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Stakeholder} & \textbf{Stuxnet} & \textbf{Reasoning} \\
+\midrule
+Iranian government/leadership & -6 & Iran lost around 1,000 centrifuges and an estimated 1-2 years of progress. The government also suffered international embarrassment but neither the government nor the program was destroyed. \\
+Iranian nuclear scientists \& engineers & -3 & The work spent was wasted and they faced suspicion from the government since Iran initially blamed internal errors or sabotage. No physical harm was caused. \\
+Iranian Civilians & -1 & There were almost no direct effects on daily life. \\
+United States & +6 & Delayed Iranian uranium enrichment without a war or US casualties. The only downside was the loss of control once the code escaped. \\
+Israel & +7 & Reduced the thread of Iran on Israel while avoiding any diplomatic problems or risk of retaliation. \\
+Regional neighbors of Iran & +3 & The delay of Iran’s nuclear program reduced the pressure for a regional arms race while avoiding war. \\
+Global bystanders & -3 & The worm spread far beyond Iran to thousands of machines worldwide causing cleanup costs and security concerns. \\
+Global Public & -2 & Normalized state-sponsored cyberattacks against physical infrastructure and gave other malicious actors a framework to study. \\
+Future victims of cyberattacks & -4 & Iran responded to Stuxnet by creating its own cyber taskforce. The Saudi Aramco attack and the US bank attacks in 2012 are widely seen as connected. \\
+\midrule
+\textbf{Total} & \textbf{-3} & Sets a precedent for cyberattacks but has no physical consequences. \\
+\bottomrule
 \end{tabularx}
-\end{table}
+\end{table*}
 
 The end result is negative but the negative consequences do not outweigh the positive benefits by much meaning that Stuxnet was a reasonably balanced action to take although still negative in its consequences.
 
-Airstrike/Military Action Stakeholder Table:
+Table~\ref{tab:airstrike-stakeholders} summarizes the stakeholder scores for military action.
 
-\begin{table}[H]
+\begin{table*}[t]
+\caption{Stakeholder Analysis of Airstrikes and Military Action}
+\label{tab:airstrike-stakeholders}
 \centering
+\footnotesize
 \renewcommand{\arraystretch}{1.2}
-\begin{tabularx}{\columnwidth}{|p{2.6cm}|c|X|}
-\hline
-Stakeholder & Airstrike & Reasoning \\ \hline
-Iranian government/leadership & -9 & Physical destruction of facilities would be a major military humiliation. However it would likely lead to support from the citizens. \\ \hline
-Iranian nuclear scientists \& engineers & -8 & Strikes on facilities would likely kill or injure workers. \\ \hline
-Iranian Civilians & -7 & Risk of casualties near sites and possible radiation contamination. Also a high risk of being involved in a war. \\ \hline
-United States & +2 & Could cause a larger setback for the nuclear program than Stuxnet but at the cost of being involved in conflicts and attacks. \\ \hline
-Israel & +4 & A large short-term setback for Iran but would cost international criticism. \\ \hline
-Regional neighbors of Iran & -5 & Risk of being caught in a war with attacks on infrastructure and disruption of the Strait of Hormuz. \\ \hline
-Global bystanders & 0 & No direct effect on computers or systems outside of the region. \\ \hline
-Global Public & -4 & Preventative strikes on a foreign nation weaken norms against force and disruption of oil shipments would affect the economy. \\ \hline
-Future victims of cyberattacks & 0 & No cyberattack precedent was created. \\ \hline
-TOTALS: & -27 & Has severe political and ethical consequences. \\ \hline
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}c>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Stakeholder} & \textbf{Airstrike} & \textbf{Reasoning} \\
+\midrule
+Iranian government/leadership & -9 & Physical destruction of facilities would be a major military humiliation. However it would likely lead to support from the citizens. \\
+Iranian nuclear scientists \& engineers & -8 & Strikes on facilities would likely kill or injure workers. \\
+Iranian Civilians & -7 & Risk of casualties near sites and possible radiation contamination. Also a high risk of being involved in a war. \\
+United States & +2 & Could cause a larger setback for the nuclear program than Stuxnet but at the cost of being involved in conflicts and attacks. \\
+Israel & +4 & A large short-term setback for Iran but would cost international criticism. \\
+Regional neighbors of Iran & -5 & Risk of being caught in a war with attacks on infrastructure and disruption of the Strait of Hormuz. \\
+Global bystanders & 0 & No direct effect on computers or systems outside of the region. \\
+Global Public & -4 & Preventative strikes on a foreign nation weaken norms against force and disruption of oil shipments would affect the economy. \\
+Future victims of cyberattacks & 0 & No cyberattack precedent was created. \\
+\midrule
+\textbf{Total} & \textbf{-27} & Has severe political and ethical consequences. \\
+\bottomrule
 \end{tabularx}
-\end{table}
+\end{table*}
 
 The Airstrikes/Military Action alternative has severe negative consequences for almost all parties involved and even the benefits granted are very
 small meaning the consequences far outweigh the benefits.
 
-Diplomacy and Sanctions Stakeholder Table:
+Table~\ref{tab:sanctions-stakeholders} summarizes the stakeholder scores for diplomacy and sanctions.
 
 
-\begin{table}[H]
+\begin{table*}[t]
+\caption{Stakeholder Analysis of Diplomacy and Sanctions}
+\label{tab:sanctions-stakeholders}
 \centering
+\footnotesize
 \renewcommand{\arraystretch}{1.2}
-\begin{tabularx}{\columnwidth}{|p{2.6cm}|c|X|}
-\hline
-Stakeholder & Sanctions & Reasoning \\ \hline
-Iranian government/leadership & -2 & Economic and diplomatic pressure but the nuclear program continues. \\ \hline
-Iranian nuclear scientists \& engineers & 0 & Work would continue uninterrupted with some difficulty getting materials due to sanctions. \\ \hline
-Iranian Civilians & -4 & Sanctions causing a rise in inflation and shortages of medicine and goods. \\ \hline
-United States & -2 & No war but Iran gets to keep developing their nuclear program. \\ \hline
-Israel & -5 & Iran’s program continues uninterrupted raising the perceived threat to Israel. \\ \hline
-Regional neighbors of Iran & -2 & A more advanced nuclear program pushes neighbors to develop their own programs to keep up. \\ \hline
-Global bystanders & 0 & No direct effect. \\ \hline
-Global Public & +1 & Reinforces diplomacy and international institutions over force. \\ \hline
-Future victims of cyberattacks & 0 & Sets no cyber precedent. \\ \hline
-TOTALS: & -14 & Has no physical consequences but allows Iran’s nuclear program to develop as it would just with some restrictions. \\ \hline
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{0.23\textwidth}c>{\raggedright\arraybackslash}X@{}}
+\toprule
+\textbf{Stakeholder} & \textbf{Sanctions} & \textbf{Reasoning} \\
+\midrule
+Iranian government/leadership & -2 & Economic and diplomatic pressure but the nuclear program continues. \\
+Iranian nuclear scientists \& engineers & 0 & Work would continue uninterrupted with some difficulty getting materials due to sanctions. \\
+Iranian Civilians & -4 & Sanctions causing a rise in inflation and shortages of medicine and goods. \\
+United States & -2 & No war but Iran gets to keep developing their nuclear program. \\
+Israel & -5 & Iran’s program continues uninterrupted raising the perceived threat to Israel. \\
+Regional neighbors of Iran & -2 & A more advanced nuclear program pushes neighbors to develop their own programs to keep up. \\
+Global bystanders & 0 & No direct effect. \\
+Global Public & +1 & Reinforces diplomacy and international institutions over force. \\
+Future victims of cyberattacks & 0 & Sets no cyber precedent. \\
+\midrule
+\textbf{Total} & \textbf{-14} & Has no physical consequences but allows Iran’s nuclear program to develop as it would just with some restrictions. \\
+\bottomrule
 \end{tabularx}
-\end{table}
+\end{table*}
 
 Diplomacy and Sanctions have a negative score for almost all parties involved although not severe. There are very few benefits to putting sanctions on Iran as their nuclear program still grows and now the U.S. and Israel have to be directly involved.
 
